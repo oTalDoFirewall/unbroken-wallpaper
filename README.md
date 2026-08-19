@@ -22,7 +22,7 @@
 
 ### 🔥 The Story
 
-I work at a company where the IT team locks everything down: no `.exe` files can be executed, and — for some cursed reason — **changing the desktop wallpaper is completely blocked** at the system level. No right-click, no Settings app, nothing.
+I study at a company where the IT team locks everything down: no `.exe` files can be executed, and — for some cursed reason — **changing the desktop wallpaper is completely blocked** at the system level. No right-click, no Settings app, nothing.
 
 So instead of accepting a corporate-grey desktop forever, I built **Unbroken Wallpaper**: a way to turn a *live video* into my desktop background using nothing but Python, a local HTTP server, and Microsoft Edge (which, ironically, IT never blocks). No `.exe`, no installer, no admin rights, no wallpaper-changing API call. Just a script that quietly tucks a browser window behind your icons.
 
@@ -113,7 +113,7 @@ Everything else — fork it, remix it, improve it, use it to fight your own oppr
 
 ### 🔥 A História
 
-Eu trabalho em uma instituição onde o time de TI trava tudo: nenhum arquivo `.exe` pode ser executado e, por algum motivo amaldiçoado, **a troca do wallpaper da área de trabalho é completamente bloqueada** a nível de sistema. Sem botão direito, sem app de Configurações, nada.
+Eu estudo em uma instituição onde o time de TI trava tudo: nenhum arquivo `.exe` pode ser executado e, por algum motivo amaldiçoado, **a troca do wallpaper da área de trabalho é completamente bloqueada** a nível de sistema. Sem botão direito, sem app de Configurações, nada.
 
 Então, ao invés de aceitar uma área de trabalho cinza-corporativa para sempre, eu criei o **Unbroken Wallpaper**: uma forma de transformar um *vídeo ao vivo* no meu papel de parede usando nada além de Python, um servidor HTTP local e o Microsoft Edge (que, ironicamente, o TI nunca bloqueia). Sem `.exe`, sem instalador, sem privilégio de admin, sem chamar nenhuma API de troca de wallpaper. Só um script que discretamente encaixa uma janela do navegador atrás dos seus ícones.
 
@@ -204,7 +204,7 @@ Todo o resto — faça fork, remixe, melhore, use para lutar contra o seu própr
 
 ### 🔥 La Historia
 
-Trabajo en una institución donde el equipo de TI bloquea todo: no se puede ejecutar ningún archivo `.exe` y, por alguna razón maldita, **cambiar el fondo de pantalla del escritorio está completamente bloqueado** a nivel de sistema. Sin clic derecho, sin app de Configuración, nada de nada.
+Estudio en una institución donde el equipo de TI bloquea todo: no se puede ejecutar ningún archivo `.exe` y, por alguna razón maldita, **cambiar el fondo de pantalla del escritorio está completamente bloqueado** a nivel de sistema. Sin clic derecho, sin app de Configuración, nada de nada.
 
 Entonces, en lugar de aceptar un escritorio gris corporativo para siempre, creé **Unbroken Wallpaper**: una forma de convertir un *video en vivo* en mi fondo de pantalla usando nada más que Python, un servidor HTTP local y Microsoft Edge (que, irónicamente, TI nunca bloquea). Sin `.exe`, sin instalador, sin permisos de administrador, sin llamar ninguna API de cambio de wallpaper. Solo un script que discretamente esconde una ventana del navegador detrás de tus íconos.
 
